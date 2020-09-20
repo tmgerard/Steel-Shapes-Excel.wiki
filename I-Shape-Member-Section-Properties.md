@@ -1,4 +1,4 @@
-# AISC Database (v15.0) I-Shape Properties
+# AISC Database (v15.0) I-Shape Member Section Properties
 
 | Property             | W-Shapes    | S-Shapes    | M-Shapes    | HP-Shapes   |
 | :------------------- | :---------: | :---------: | :---------: | :---------: |
