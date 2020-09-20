@@ -91,7 +91,7 @@
 
 See the AISC Shapes Database spreadsheet for definitions of each property.
       
-&alpha; will be troublsome in VBA as it cannot be declared a constant. The unicode string will have to be created &alpha; = ChrW(945) in VBA
+&alpha; will be troublesome in VBA as it cannot be declared a constant. The Unicode string will have to be created &alpha; = ChrW(945) in VBA
 
 X = All shapes have the given property
 
